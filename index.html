@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Saya | Web Developer</title>
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <!-- CSS -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 10%;
+            background: rgba(15, 23, 42, 0.9);
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #cbd5e1;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #38bdf8;
+        }
+
+        /* Hero */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(to bottom, #1e293b, #0f172a);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero span {
+            color: #38bdf8;
+        }
+
+        .hero-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 3px solid #00c6ff;
+            box-shadow: 0 0 20px #00c6ff;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            background: #38bdf8;
+            color: #0f172a;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 1.5rem;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(56, 189, 248, 0.3);
+        }
+
+        /* Projects */
+        .projects {
+            padding: 5rem 10%;
+        }
+
+        .projects h2 {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: #1e293b;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .project-img {
+            height: 200px;
+            background: #334155;
+        }
+
+        .project-info {
+            padding: 1.5rem;
+        }
+
+        .project-card:hover {
+            transform: scale(1.05);
+        }
+
+        /* Contact */
+        .contact {
+            padding: 5rem 10%;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        input, textarea {
+            padding: 1rem;
+            background: #1e293b;
+            border: 1px solid #334155;
+            color: white;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            border-top: 1px solid #334155;
+        }
+       .text-link {
+  text-decoration: none; /* hilangkan garis bawah */
+  color: inherit;        /* ikut warna teks biasa */
+  cursor: pointer;       /* tetap bisa diklik */
+}
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">My<span>Folio</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <img src="assets/WIN_20251008_11_11_13_Pro.jpg" class="hero-img">
+            <h1>Halo, Saya <span>Muhammad Ghathfan Raviansyah</span></h1>
+            <p>Junior Web Developer & Designer</p>
+            <a href="#projects" class="btn">Lihat Karya</a>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>Proyek Terbaru</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="project-img"></div>
+                <div class="project-info">
+                    <a href="https://ghathfan2010.github.io/katalog-mobil/" class="text-link" target="_blank">Katalog Mobil</a>
+                    <p>Mobil Mobilan </p>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-img"></div>
+                <div class="project-info">
+                   <a href="https://ghathfan2010.github.io/Jadwal-Shalat/" class="text-link" target="_blank">Jadwal Shalat</a>
+                    <p>Aplikasi jadwal shalat berdasarkan lokasi pengguna.</p>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Hubungi Saya</h2>
+        <form id="contact-form">
+            <input type="text" placeholder="Nama Lengkap" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Pesan Anda"></textarea>
+            <button type="submit" class="btn">Kirim Pesan</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Muhammad Ghathfan Raviansyah. Dibuat dengan ❤️</p>
+    </footer>
+
+    <!-- JS -->
+    <script>
+        // Alert saat form dikirim
+        document.getElementById("contact-form").addEventListener("submit", function(e){
+            e.preventDefault();
+            alert("Pesan berhasil dikirim!");
+        });
+    </script>
+
+</body>
+</html>
